@@ -4,6 +4,16 @@
 
 I build backend services in Python and Go. My personal projects explore event processing, in-memory storage and API design.
 
+## Tech stack
+
+<p align="center">
+  <img src="./stack-1.svg" width="344" alt="Backend — Python, Go, FastAPI, Django">
+  <img src="./stack-2.svg" width="344" alt="Databases — PostgreSQL, Redis, MySQL">
+  <br>
+  <img src="./stack-3.svg" width="344" alt="AI / ML — pandas, scikit-learn, Ollama">
+  <img src="./stack-4.svg" width="344" alt="DevOps — Docker, Linux, Prometheus, Grafana">
+</p>
+
 ## Featured project
 
 ### [ADR-P · Abuse Detection & Response Platform](https://github.com/Samuraiprm/ADR-P)
