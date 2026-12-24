@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="344" height="242" viewBox="0 0 344 242">
+<title>DEVELOPER STATISTICS</title>
+<rect x="3" y="3" width="338" height="236" rx="13" fill="#100c19" stroke="#48305f"/>
+<path stroke="#b262ff" stroke-width="3" d="M21 19v13"/>
+<g font-family="DejaVu Sans,sans-serif">
+<text x="32" y="30" fill="#f3edff" font-size="13" letter-spacing="1.5" font-weight="bold">DEVELOPER STATISTICS</text>
+<path stroke="#322540" d="M20 43H324"/>
+<text x="21" y="69" font-size="13" fill="#ede7fc" text-anchor="start">Repositories</text><text x="322" y="69" font-size="14" fill="#d8b4fe" text-anchor="end">20</text>
+<text x="21" y="99" font-size="13" fill="#ede7fc" text-anchor="start">Project commits</text><text x="322" y="99" font-size="14" fill="#d8b4fe" text-anchor="end">66</text>
+<text x="21" y="129" font-size="13" fill="#ede7fc" text-anchor="start">Languages</text><text x="322" y="129" font-size="14" fill="#d8b4fe" text-anchor="end">7</text>
+<text x="21" y="159" font-size="13" fill="#ede7fc" text-anchor="start">Source lines</text><text x="322" y="159" font-size="14" fill="#d8b4fe" text-anchor="end">18,926</text>
+<text x="21" y="189" font-size="13" fill="#ede7fc" text-anchor="start">Source files</text><text x="322" y="189" font-size="14" fill="#d8b4fe" text-anchor="end">146</text>
+<text x="21" y="219" font-size="13" fill="#ede7fc" text-anchor="start">Source size</text><text x="322" y="219" font-size="14" fill="#d8b4fe" text-anchor="end">538.7 KiB</text>
+
+</g></svg>

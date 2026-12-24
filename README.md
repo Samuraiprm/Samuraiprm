@@ -29,6 +29,20 @@ How does a suspicious event turn into a decision? A Go service accepts webhook e
 | [In-Memory KV Storage](https://github.com/Samuraiprm/in-memory-kv-storage) | A Go TCP server that speaks Redis RESP and supports key expiration and pub/sub. | [Command handling](https://github.com/Samuraiprm/in-memory-kv-storage/blob/main/internal/server/server.go) |
 | [URL Shortener](https://github.com/Samuraiprm/url-shortener) | A Go service that creates short links, caches redirects in Redis and records clicks in PostgreSQL. | [Link resolution](https://github.com/Samuraiprm/url-shortener/blob/main/internal/service/url_service.go) |
 
+## Project statistics
+
+<p align="center">
+  <img src="./statistics.svg" width="344" alt="Public repositories, project commits, languages, source lines, files and size">
+  <img src="./languages.svg" width="344" alt="Language distribution by source bytes">
+</p>
+
+<details>
+<summary>How the numbers are calculated</summary>
+
+[The daily script](./stats.py) counts public projects I own, excluding forks and this profile. Project commits include all authors on each default branch. File counts, physical lines (including comments and blank lines) and byte shares use recognized source files from the latest snapshots. HTML and CSS are included. For notebooks, only code cells count. Data files, documentation and common build and dependency directories are excluded.
+
+</details>
+
 ## What I’m exploring
 
 - **Reliable event processing** — how to retry a failed operation without acting twice on the same event.

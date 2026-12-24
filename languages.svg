@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="344" height="242" viewBox="0 0 344 242">
+<title>MOST USED LANGUAGES</title>
+<rect x="3" y="3" width="338" height="236" rx="13" fill="#100c19" stroke="#48305f"/>
+<path stroke="#b262ff" stroke-width="3" d="M21 19v13"/>
+<g font-family="DejaVu Sans,sans-serif">
+<text x="32" y="30" fill="#f3edff" font-size="13" letter-spacing="1.5" font-weight="bold">MOST USED LANGUAGES</text>
+<path stroke="#322540" d="M20 43H324"/>
+<text x="21" y="62" font-size="13" fill="#ede7fc" text-anchor="start">Go</text><text x="322" y="62" font-size="12" fill="#c084fc" text-anchor="end">25.2%</text><rect x="21" y="67" width="301" height="4" rx="2" fill="#322540"/><rect x="21" y="67" width="75.89" height="4" rx="2" fill="#c084fc"/>
+<text x="21" y="88" font-size="13" fill="#ede7fc" text-anchor="start">Python</text><text x="322" y="88" font-size="12" fill="#9985ff" text-anchor="end">17.4%</text><rect x="21" y="93" width="301" height="4" rx="2" fill="#322540"/><rect x="21" y="93" width="52.44" height="4" rx="2" fill="#9985ff"/>
+<text x="21" y="114" font-size="13" fill="#ede7fc" text-anchor="start">HTML</text><text x="322" y="114" font-size="12" fill="#799fff" text-anchor="end">16.1%</text><rect x="21" y="119" width="301" height="4" rx="2" fill="#322540"/><rect x="21" y="119" width="48.58" height="4" rx="2" fill="#799fff"/>
+<text x="21" y="140" font-size="13" fill="#ede7fc" text-anchor="start">JavaScript</text><text x="322" y="140" font-size="12" fill="#64cfea" text-anchor="end">15.8%</text><rect x="21" y="145" width="301" height="4" rx="2" fill="#322540"/><rect x="21" y="145" width="47.68" height="4" rx="2" fill="#64cfea"/>
+<text x="21" y="166" font-size="13" fill="#ede7fc" text-anchor="start">CSS</text><text x="322" y="166" font-size="12" fill="#ef91d8" text-anchor="end">14.7%</text><rect x="21" y="171" width="301" height="4" rx="2" fill="#322540"/><rect x="21" y="171" width="44.30" height="4" rx="2" fill="#ef91d8"/>
+<text x="21" y="192" font-size="13" fill="#ede7fc" text-anchor="start">TypeScript</text><text x="322" y="192" font-size="12" fill="#f5bc80" text-anchor="end">10.4%</text><rect x="21" y="197" width="301" height="4" rx="2" fill="#322540"/><rect x="21" y="197" width="31.25" height="4" rx="2" fill="#f5bc80"/>
+<text x="21" y="218" font-size="13" fill="#ede7fc" text-anchor="start">SQL</text><text x="322" y="218" font-size="12" fill="#ada1c1" text-anchor="end">0.3%</text><rect x="21" y="223" width="301" height="4" rx="2" fill="#322540"/><rect x="21" y="223" width="0.86" height="4" rx="2" fill="#ada1c1"/>
+
+</g></svg>
