@@ -43,6 +43,10 @@ How does a suspicious event turn into a decision? A Go service accepts webhook e
 
 </details>
 
+<p align="center">
+  <img src="./terminal.svg" width="694" alt="ADR-P detects abuse with Python and Go. KV Storage serves Redis commands over TCP. URL Shortener caches links and tracks clicks.">
+</p>
+
 ## What I’m exploring
 
 - **Reliable event processing** — how to retry a failed operation without acting twice on the same event.
