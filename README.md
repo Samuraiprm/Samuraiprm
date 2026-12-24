@@ -1,16 +1,38 @@
-## Hi there 👋
+<h1 align="center">Vyacheslav Slobodin</h1>
+<p align="center"><strong>Python &amp; Go · Backend development · Abuse detection</strong></p>
+<p align="center"><a href="https://github.com/Samuraiprm/ADR-P">ADR-P</a> &nbsp; / &nbsp; <a href="https://github.com/Samuraiprm/in-memory-kv-storage">KV Storage</a> &nbsp; / &nbsp; <a href="https://github.com/Samuraiprm/url-shortener">URL Shortener</a></p>
 
-<!--
-**Samuraiprm/Samuraiprm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build backend services in Python and Go. My personal projects explore event processing, in-memory storage and API design.
 
-Here are some ideas to get you started:
+## Featured project
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### [ADR-P · Abuse Detection & Response Platform](https://github.com/Samuraiprm/ADR-P)
+
+How does a suspicious event turn into a decision? A Go service accepts webhook events and sends them to Redis Streams. A Python worker evaluates rules and scores anomalies with Isolation Forest. It stores the verdict in PostgreSQL and publishes it for a separate response service.
+
+[Follow an event through the Python worker](https://github.com/Samuraiprm/ADR-P/blob/master/detection/consumer.py) · [Explore the Docker Compose setup](https://github.com/Samuraiprm/ADR-P/blob/master/docker-compose.yml)
+
+## More backend projects
+
+| Project | What I built | Start with |
+| --- | --- | --- |
+| [In-Memory KV Storage](https://github.com/Samuraiprm/in-memory-kv-storage) | A Go TCP server that speaks Redis RESP and supports key expiration and pub/sub. | [Command handling](https://github.com/Samuraiprm/in-memory-kv-storage/blob/main/internal/server/server.go) |
+| [URL Shortener](https://github.com/Samuraiprm/url-shortener) | A Go service that creates short links, caches redirects in Redis and records clicks in PostgreSQL. | [Link resolution](https://github.com/Samuraiprm/url-shortener/blob/main/internal/service/url_service.go) |
+
+## What I’m exploring
+
+- **Reliable event processing** — how to retry a failed operation without acting twice on the same event.
+- **Local AI** — running language models with Ollama and LM Studio for document analysis and automation.
+
+<details>
+<summary><strong>Обо мне и проектах на русском</strong></summary>
+
+Я Вячеслав Слободин. В личных проектах пишу бэкенд на Python и Go, изучаю обработку событий, хранение данных в памяти и проектирование API.
+
+- **[ADR-P](https://github.com/Samuraiprm/ADR-P)** — мой основной проект. Сервис принимает события, проверяет их по правилам, оценивает аномалии с помощью Isolation Forest и передаёт решение сервису реагирования.
+- **[KV Storage](https://github.com/Samuraiprm/in-memory-kv-storage)** — хранилище в оперативной памяти. На нём я изучаю сетевые протоколы, конкурентный доступ и восстановление данных после перезапуска.
+- **[URL Shortener](https://github.com/Samuraiprm/url-shortener)** — сервис коротких ссылок с кешированием переходов в Redis и статистикой в PostgreSQL.
+
+Сейчас разбираюсь, как повторно обрабатывать события после сбоев без дублирования действий. Ещё экспериментирую с локальными языковыми моделями для анализа документов и автоматизации.
+
+</details>
