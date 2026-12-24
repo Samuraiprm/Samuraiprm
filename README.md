@@ -1,4 +1,4 @@
-<h1 align="center">Vyacheslav Slobodin</h1>
+<h1 align="center"><img src="./banner.png" width="100%" alt="Vyacheslav Slobodin"></h1>
 <p align="center"><strong>Python &amp; Go · Backend development · Abuse detection</strong></p>
 <p align="center"><a href="https://github.com/Samuraiprm/ADR-P">ADR-P</a> &nbsp; / &nbsp; <a href="https://github.com/Samuraiprm/in-memory-kv-storage">KV Storage</a> &nbsp; / &nbsp; <a href="https://github.com/Samuraiprm/url-shortener">URL Shortener</a></p>
 
